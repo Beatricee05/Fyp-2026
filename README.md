@@ -30,3 +30,4 @@ npm run web
 - Mobile uses Supabase direct client with email/password auth, patrol tracking, incident reporting, local pending queue, and sync button.
 - Web uses `@supabase/ssr` for auth/session and dashboard analytics.
 - Replace map placeholders with Mapbox/Google Maps keys when ready.
+# Fyp-2026
